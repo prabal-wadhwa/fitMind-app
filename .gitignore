@@ -73,3 +73,32 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Environment variables
+.env
+.env.*
+
+# React Native / Expo cache
+.expo/
+.expo-shared/
+
+# Metro cache
+.cache/
+.tmp/
+
+# Logs
+logs
+*.log
+
+# VS Code
+.vscode/
+
+# Mac hidden files (extra safety)
+.AppleDouble
+.LSOverride
+
+# Android keystore (safety)
+*.jks
+
+# TypeScript
+*.tsbuildinfo

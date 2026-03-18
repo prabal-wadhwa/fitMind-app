@@ -1,0 +1,66 @@
+diff --git a/node_modules/react-native-sensors/android/build.gradle b/node_modules/react-native-sensors/android/build.gradle
+index f1526ec..4e50c25 100644
+--- a/node_modules/react-native-sensors/android/build.gradle
++++ b/node_modules/react-native-sensors/android/build.gradle
+@@ -1,48 +1,38 @@
+-
+ def safeExtGet(prop, fallback) {
+     rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+ }
+ 
+-repositories {
+-  mavenCentral()
+-  google()
+-  jcenter()
+-}
+-
+ buildscript {
+     repositories {
+         google()
+-        jcenter()
+-    }
+-
+-    dependencies {
+-        classpath("com.android.tools.build:gradle:3.5.1")
++        mavenCentral()
+     }
+ }
+ 
+ apply plugin: 'com.android.library'
+ 
+ android {
+-    compileSdkVersion safeExtGet('compileSdkVersion', 23)
++    compileSdkVersion safeExtGet('compileSdkVersion', 33)
+ 
+     defaultConfig {
+-        minSdkVersion 17
+-        targetSdkVersion 29
++        minSdkVersion 21
++        targetSdkVersion 33
+         versionCode 1
+         versionName "1.0"
+-        ndk {
+-            abiFilters "armeabi-v7a", "x86"
+-        }
+     }
++
+     lintOptions {
+-       warning 'InvalidPackage'
++        warning 'InvalidPackage'
+     }
+ }
+ 
+-
++repositories {
++    google()
++    mavenCentral()
++}
+ 
+ dependencies {
+     implementation 'com.facebook.react:react-native:+'
+-    implementation 'androidx.appcompat:appcompat:1.0.2'
+-    implementation 'androidx.annotation:annotation:1.0.2'
++    implementation 'androidx.appcompat:appcompat:1.6.1'
++    implementation 'androidx.annotation:annotation:1.6.0'
+ }
+\ No newline at end of file
